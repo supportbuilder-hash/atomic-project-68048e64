@@ -1,0 +1,481 @@
+{
+  "nav": {
+    "home": "Home",
+    "solution_essence": "Solution Fundamentals",
+    "solubility_curve": "Solubility Curve",
+    "crystallization": "Crystallization",
+    "concentration_calculation": "Concentration Calculation"
+  },
+  "cta": {
+    "primary": "Start Learning"
+  },
+  "footer": {
+    "tagline": "Animated breakdown of solution fundamentals to master middle school exam calculation problems",
+    "rights": "All rights reserved."
+  },
+  "crystallization": {
+    "intro": {
+      "eyebrow": "Topic 4 · Crystallization",
+      "title": "Crystallization: Making Solutes Visible Again",
+      "subtitle": "When a solution can no longer dissolve more solute, excess solute reappears as crystals—this is crystallization.",
+      "description": "Crystallization is the process of extracting solute crystals from a solution. The core principle is to reduce the solute's solubility so that the actual dissolved amount exceeds the maximum solubility at that temperature (saturation solubility), causing the excess to precipitate as crystals. Based on how solubility is reduced, crystallization is divided into two types: evaporative crystallization and cooling crystallization.",
+      "points": [
+        {
+          "title": "蒸发结晶",
+          "description": "通过蒸发溶剂,通常是水,让溶质浓度不断升高,直至饱和、过饱和,进而析出晶体。适合溶解度受温度影响较小的物质,例如氯化钠。"
+        },
+        {
+          "title": "冷却结晶",
+          "description": "也叫降温结晶,通过降低温度让溶解度下降,使原本溶解的溶质析出。适合溶解度随温度变化很大的物质,例如硝酸钾。"
+        },
+        {
+          "title": "选择依据",
+          "description": "选哪种结晶方式,关键看溶质的溶解度曲线。曲线陡峭,受温度影响大,优先选冷却结晶;曲线平缓,受温度影响小,优先选蒸发结晶。"
+        }
+      ]
+    },
+    "demoHeading": {
+      "title": "Animated Demonstration: Understanding Crystallization Like Watching a Cartoon",
+      "subtitle": "The left and right sides show the complete process of evaporative and cooling crystallization respectively. Pay attention to changes in liquid level and crystal formation."
+    },
+    "evaporation": {
+      "title": "Evaporative Crystallization",
+      "subtitle": "Liquid level drops, crystals precipitate",
+      "description": "Continuous heating of the solution causes water to evaporate and solute concentration to increase. When concentration exceeds the solubility at that temperature, excess solute precipitates as crystals and accumulates at the container bottom.",
+      "note": "Suitable for substances with low temperature-dependent solubility, such as extracting sodium chloride from seawater by solar evaporation.",
+      "steps": [
+        "① 加热溶液,水分子不断变成水蒸气逸出",
+        "② 液面持续下降,剩余溶质浓度越来越高",
+        "③ 溶液达到饱和后继续蒸发,多余溶质开始析出",
+        "④ 持续加热至溶剂大幅减少,晶体不断增多"
+      ]
+    },
+    "cooling": {
+      "title": "Cooling Crystallization",
+      "subtitle": "Temperature drops, crystals form",
+      "description": "Slowly cool a hot saturated solution. As temperature decreases, solute solubility decreases. Previously dissolved solute can no longer remain in solution and precipitates as crystals.",
+      "note": "Suitable for substances with high temperature-dependent solubility, such as purifying potassium nitrate from a mixed solution of potassium nitrate and sodium chloride.",
+      "steps": [
+        "① 先加热配制成高温下的饱和溶液",
+        "② 缓慢冷却,温度不断下降",
+        "③ 溶解度随温度降低而减小,析出条件逐渐满足",
+        "④ 多余溶质以晶体形式析出,溶剂量基本不变"
+      ]
+    },
+    "comparison": {
+      "eyebrow": "Method Comparison",
+      "title": "Evaporative Crystallization vs. Cooling Crystallization",
+      "subtitle": "These methods differ in principle and application. Exam questions often require you to accurately determine which method to use.",
+      "headers": {
+        "dimension": "Comparison Dimension",
+        "evaporation": "Evaporative Crystallization",
+        "cooling": "Cooling Crystallization"
+      },
+      "legend": "Marks the comparison points most prone to errors and most frequently tested in exams",
+      "rows": [
+        {
+          "dimension": "基本原理",
+          "evaporation": "减少溶剂,使浓度升高至饱和、过饱和",
+          "cooling": "降低温度,使溶解度减小",
+          "highlight": false
+        },
+        {
+          "dimension": "适用溶质",
+          "evaporation": "溶解度受温度影响小,如氯化钠",
+          "cooling": "溶解度随温度变化大,如硝酸钾",
+          "highlight": true
+        },
+        {
+          "dimension": "溶剂量变化",
+          "evaporation": "明显减少",
+          "cooling": "基本不变",
+          "highlight": true
+        },
+        {
+          "dimension": "常见操作",
+          "evaporation": "加热蒸发皿,用玻璃棒搅拌防止飞溅",
+          "cooling": "先加热溶解,再自然或水浴冷却",
+          "highlight": false
+        },
+        {
+          "dimension": "典型实例",
+          "evaporation": "海水晒盐、粗盐提纯",
+          "cooling": "混合物中提纯硝酸钾",
+          "highlight": false
+        },
+        {
+          "dimension": "易错点",
+          "evaporation": "蒸发过快会导致溶质飞溅损失",
+          "cooling": "冷却过快可能使晶体颗粒过细、不纯",
+          "highlight": true
+        }
+      ]
+    },
+    "examples": {
+      "eyebrow": "Real-World Applications",
+      "title": "Crystallization Applications in Daily Life and Industry",
+      "subtitle": "Once you understand the principles, these real-world scenarios will become clear.",
+      "items": [
+        {
+          "title": "海水晒盐",
+          "method": "蒸发结晶",
+          "description": "沿海地区利用阳光和风力使海水中的水分持续蒸发,氯化钠溶解度受温度影响很小,因此采用蒸发结晶大规模提取食盐。",
+          "image": "https://titoaistorageaccount.blob.core.windows.net/titoai-storage/site-images/64beb07049594daf9933b43f0871e6dd.jpg"
+        },
+        {
+          "title": "硝酸钾提纯",
+          "method": "冷却结晶",
+          "description": "硝酸钾溶解度随温度变化剧烈,将含有少量氯化钠的硝酸钾热饱和溶液冷却,硝酸钾大量析出而氯化钠几乎不析出,从而实现提纯。",
+          "image": "https://titoaistorageaccount.blob.core.windows.net/titoai-storage/site-images/d6cf443ebbdf48bbbb34211cc12363f7.jpg"
+        },
+        {
+          "title": "粗盐提纯实验",
+          "method": "蒸发结晶",
+          "description": "初中化学实验中,将粗盐溶解、过滤除去不溶性杂质后,再通过蒸发结晶得到较纯净的食盐晶体,是中考常考的基础实验。",
+          "image": "https://titoaistorageaccount.blob.core.windows.net/titoai-storage/site-images/e70f03a2ff974298ba5cd510d957ee50.jpg"
+        },
+        {
+          "title": "工业提纯硝酸钾肥料",
+          "method": "冷却结晶",
+          "description": "化肥工业中常利用冷却结晶从混合盐溶液中分离出纯净的硝酸钾,用于生产钾肥,这正是溶解度曲线陡峭物质的典型应用。",
+          "image": "https://titoaistorageaccount.blob.core.windows.net/titoai-storage/site-images/a352f190164546ec832dc7c13941a945.jpg"
+        }
+      ]
+    },
+    "practice": {
+      "eyebrow": "Calculation and Application",
+      "title": "Crystallization Comprehensive Calculation Practice",
+      "subtitle": "Click on questions to expand detailed solution steps. Perfect for practicing from scratch by following the reasoning.",
+      "items": [
+        {
+          "question": "20℃时,硝酸钾的溶解度为31.6克。现有80℃时的硝酸钾饱和溶液200克,冷却到20℃,最多能析出多少克硝酸钾晶体?已知80℃时硝酸钾溶解度为169克。",
+          "steps": [
+            "第一步:求80℃饱和溶液中溶质和溶剂的质量。溶解度169克表示每100克水中最多溶解169克硝酸钾,即每269克饱和溶液中含169克溶质、100克水。",
+            "第二步:用比例求200克饱和溶液中的溶质质量,溶质约等于200乘以169除以269,约125.7克,溶剂即水约等于200减125.7,约74.3克。",
+            "第三步:求20℃时,74.3克水最多能溶解多少硝酸钾。根据20℃溶解度31.6克每100克水,可溶解约等于74.3乘以31.6除以100,约23.5克。",
+            "第四步:析出晶体质量等于原溶质质量减去20℃时仍能溶解的质量,约125.7减23.5,约102.2克。"
+          ],
+          "answer": "最多能析出约102.2克硝酸钾晶体。关键是先用溶解度比例求出溶剂质量不变,再比较两个温度下的最大溶解量。"
+        },
+        {
+          "question": "将50克氯化钠和硝酸钾的混合物溶于100克热水中配成饱和溶液,冷却结晶后过滤,得到硝酸钾晶体28克,滤液中硝酸钾没有继续析出。若20℃时氯化钠的溶解度为36克,混合物中氯化钠的质量分数约为多少?假设氯化钠没有析出。",
+          "steps": [
+            "第一步:明确冷却结晶后析出的28克都是硝酸钾晶体,因为氯化钠溶解度受温度影响小,不随冷却析出。",
+            "第二步:混合物总质量为50克,其中硝酸钾的质量多于28克,还有溶解在滤液中的部分,氯化钠质量等于50克减去硝酸钾总质量。",
+            "第三步:结合滤液恰好饱和的条件,用20℃溶解度数据求出滤液中还溶解的硝酸钾质量,再加上28克得到硝酸钾总质量。",
+            "第四步:求出硝酸钾总质量后,用50克减去即得氯化钠质量,再除以50克得到质量分数。"
+          ],
+          "answer": "此类题目的关键是区分析出的晶体和混合物总量两个层次,先锁定不易析出的氯化钠质量不变,再用差值法求出目标组分的质量分数。"
+        },
+        {
+          "question": "实验室用蒸发结晶法提纯粗盐,下列操作中最可能导致食盐损失或结晶不完全的是哪一步?为什么?",
+          "steps": [
+            "第一步:回顾蒸发结晶的操作顺序,溶解、过滤、蒸发、冷却、转移。",
+            "第二步:蒸发阶段若加热过猛,会使液滴飞溅,带走部分食盐颗粒,造成损失。",
+            "第三步:当蒸发皿中出现大量固体时若继续用大火猛烧,容易使食盐飞溅出蒸发皿。",
+            "第四步:正确做法是当出现较多固体时改用余热蒸干,并用玻璃棒不断搅拌防止暴沸飞溅。"
+          ],
+          "answer": "蒸发过程中加热过猛导致液滴飞溅,是最常见的失分点。正确操作是出现较多固体时停止加热,用余热蒸干。"
+        }
+      ]
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Grade 9 Chemistry · Solution Topic",
+      "titlePrefix": "Master the",
+      "titleHighlight": "fundamentals",
+      "titleSuffix": "of solutions and follow animations to understand every difficult problem from a molecular perspective",
+      "subtitle": "Learn from scratch how solutes disperse uniformly in solvents. Use visual animations to break down solubility curves, crystallization, and concentration calculations. Combined with curated real exam questions and prediction analysis, master the calculation problems that make the biggest difference in Shanghai middle school exams.",
+      "primaryCta": "Enter the Solution Essence Course",
+      "secondaryCta": "View Real Exam Analysis",
+      "imageAlt": "Junior high school student conducting chemistry solution experiment in class"
+    },
+    "painPoints": {
+      "eyebrow": "Why Solutions Always Cost Points",
+      "title": "Simple-looking solutions hide these cognitive traps",
+      "subtitle": "Many students treat solutions as rote memorization. Once a question changes context or shows a different image, they don't know where to start. Find the bottleneck first, then break through it with targeted solutions.",
+      "items": [
+        {
+          "title": "溶质真的「消失」了吗",
+          "description": "把溶解当成消失不见，看不到分子和离子如何均匀分散，一遇到微观示意图题就不知所措。"
+        },
+        {
+          "title": "溶解度曲线只会死记",
+          "description": "不理解曲线背后温度与溶解度的关系，换一道稍微变形的图像题就读不懂了。"
+        },
+        {
+          "title": "结晶方法傻傻分不清",
+          "description": "降温结晶与蒸发结晶的适用条件混淆，导致方法选择类题目大量失分。"
+        },
+        {
+          "title": "计算综合题层层卡壳",
+          "description": "溶质质量分数、稀释、混合溶液计算环环相扣，一步算错后面全错。"
+        }
+      ]
+    },
+    "modules": {
+      "eyebrow": "Four Major Topics, Layer by Layer Breakdown",
+      "title": "Learning pathway designed by knowledge logic",
+      "subtitle": "From essential concepts to comprehensive calculation problems, each topic includes animated demonstrations and targeted practice. Perfect for beginners building a complete system from scratch.",
+      "thumbnailAlt": "Colorful solution beakers in a laboratory",
+      "enter": "Start Learning",
+      "items": [
+        {
+          "title": "溶液的本质",
+          "description": "用动画拆解溶质在溶剂中均匀分散的微观过程，建立正确的溶液概念，不再死记定义。",
+          "tag": "基础必学"
+        },
+        {
+          "title": "溶解度曲线",
+          "description": "看懂温度与溶解度的关系，掌握曲线上每一个点的含义与常见读图陷阱。",
+          "tag": "图像专题"
+        },
+        {
+          "title": "结晶方法",
+          "description": "厘清降温结晶与蒸发结晶的适用场景，攻克方法选择类题目。",
+          "tag": "方法辨析"
+        },
+        {
+          "title": "浓度计算综合",
+          "description": "从溶质质量分数到稀释配制，逐步拆解中考计算综合题的解题逻辑。",
+          "tag": "计算综合"
+        }
+      ]
+    },
+    "essenceDemo": {
+      "eyebrow": "Visible Dissolution Process",
+      "title": "One animation shows how solutes \"move into\" the solvent",
+      "subtitle": "Orange squares represent solute particles, light dots represent water molecules. Click the button to watch how solute particles are surrounded by water molecules, broken apart, and evenly dispersed throughout the solution. This is the microscopic truth of solutions—not \"disappearing.\"",
+      "toggleButton": "Toggle Dissolution State",
+      "captionClustered": "Current state: Solute particles clustered as solid, not yet dispersed.",
+      "captionDissolved": "Current state: Solute surrounded by water molecules, evenly dispersed throughout the solution."
+    },
+    "exam2026": {
+      "eyebrow": "Real Exam Practice",
+      "title": "2026 Shanghai Middle School Entrance Exam Solution Questions & Analysis",
+      "subtitle": "Selected real exam questions based on Shanghai's solution topic exam style. Each question is broken down step-by-step, with answers and explanations presented together to help you master the scoring key points.",
+      "difficultyLabel": "Difficulty {level} / 5 stars",
+      "items": [
+        {
+          "topic": "溶解度曲线读图",
+          "level": 3,
+          "question": "20℃时，甲的溶解度为35g，乙的溶解度为60g。将甲、乙两种固体各40g分别加入50g水中，充分搅拌，所得两种溶液中，溶质质量分数较大的是哪一种？",
+          "analysis": "关键是先判断能否完全溶解，再用实际溶解的质量计算，而不是直接把40g代入公式。50g水最多溶解甲：35×50/100=17.5g，40g甲不能全部溶解，溶液质量=50+17.5=67.5g，质量分数≈25.9%。50g水最多溶解乙：60×50/100=30g，40g乙也不能全溶，溶液质量=50+30=80g，质量分数=30/80=37.5%。所以乙溶液的溶质质量分数更大。"
+        },
+        {
+          "topic": "结晶方法选择",
+          "level": 4,
+          "question": "硝酸钾的溶解度随温度升高而显著增大，氯化钠的溶解度受温度影响很小。现有含少量氯化钠杂质的硝酸钾粗盐，应采用哪种方法提纯，并说明原因。",
+          "analysis": "应采用降温结晶（冷却热饱和溶液）。硝酸钾溶解度随温度变化大，升温溶解后降温，溶解度骤降，大量硝酸钾会结晶析出；氯化钠溶解度受温度影响很小，仍留在溶液中，从而实现分离。若改用蒸发结晶，氯化钠和硝酸钾都会因水分减少而析出，无法达到提纯效果。"
+        },
+        {
+          "topic": "浓度计算综合",
+          "level": 5,
+          "question": "将20g溶质质量分数为15%的氯化钠溶液与30g溶质质量分数为25%的氯化钠溶液混合，再加水稀释成溶质质量分数为10%的溶液，求需要加水多少克。",
+          "analysis": "核心思路是溶质质量在加水前后不变，只有溶液总质量变化。混合后溶质总质量=20×15%+30×25%=3+7.5=10.5g；混合后溶液总质量=20+30=50g。设需加水xg，则10.5÷(50+x)=10%，解得50+x=105，x=55g。"
+        }
+      ]
+    },
+    "predict2027": {
+      "eyebrow": "Exam Prediction",
+      "title": "2027 Shanghai Middle School Entrance Exam Solution Predicted Questions & Analysis",
+      "subtitle": "Based on recent exam trends and the difficulty progression of comprehensive calculation problems, we predict the question types likely to appear in 2027, helping you adapt to the exam direction in advance.",
+      "difficultyLabel": "Difficulty {level} / 5 stars",
+      "items": [
+        {
+          "topic": "多过程综合：溶解＋结晶＋计算",
+          "level": 5,
+          "question": "预测题型：给出某物质的溶解度曲线，并设置「加热溶解—冷却结晶—过滤—计算产率」的连续操作情境，要求根据曲线数据计算析出晶体的质量，并追问实际产率低于理论值的可能原因。",
+          "analysis": "上海中考正从单一计算转向「实验情境＋图像信息＋计算」三合一的综合题。备考时要练习先从溶解度曲线中提取关键数据，再代入结晶计算公式，同时能解释实际结果与理论偏差的原因，如冷却不充分、转移过程中溶液残留等。"
+        },
+        {
+          "topic": "图像信息转换计算",
+          "level": 4,
+          "question": "预测题型：给出两种物质溶解度曲线的交点，要求判断该温度下两种溶液是否可能溶质质量分数相等并说明原因，并追加一问：升高温度后哪种溶液的溶质质量分数变化更快。",
+          "analysis": "交点温度下两物质溶解度相等，若两溶液均为该温度下的饱和溶液，则溶质质量分数相等；若为不饱和溶液，则不一定相等。这类问法考查「溶解度相等不等于浓度一定相等」这一易错点，是未来命题强化概念辨析的方向。"
+        },
+        {
+          "topic": "稀释与混合的逆向计算",
+          "level": 5,
+          "question": "预测题型：已知稀释后溶液的质量分数和加水的质量，要求逆向求出稀释前溶液的质量分数或质量，强化「溶质质量守恒」的逆向运用能力。",
+          "analysis": "逆向计算题是近年提高区分度的常见方式。核心是无论正向稀释还是逆向还原，溶质质量始终不变，建议设未知数列方程求解，而不是死记某个固定公式。"
+        }
+      ]
+    },
+    "stats": {
+      "title": "One-stop coverage of all solution topic exam points",
+      "items": [
+        {
+          "value": "4",
+          "label": "核心专题模块"
+        },
+        {
+          "value": "6+",
+          "label": "真题与预测题精解"
+        },
+        {
+          "value": "3",
+          "label": "计算综合题型拆解"
+        },
+        {
+          "value": "0到1",
+          "label": "零基础可跟学的讲解节奏"
+        }
+      ]
+    },
+    "finalCta": {
+      "title": "Start now and turn solutions into your scoring specialty",
+      "subtitle": "Follow animations step-by-step to build solid understanding of solution essentials, then test your mastery with real exam and predicted questions.",
+      "primaryCta": "Start Learning Solution Essentials",
+      "secondaryCta": "Challenge Concentration Calculation Problems",
+      "imageAlt": "Student writing on chemistry exam paper at desk"
+    }
+  },
+  "hero": {
+    "eyebrow": "Understand the solution",
+    "title": "What really happens inside a glass of sugar water?",
+    "subtitle": "See solutes, solvents and solutions from the molecule's point of view, and build a solid foundation for exam-style calculation questions.",
+    "ctaLabel": "Watch the molecules move",
+    "mascotLine": "Hi, I'm Dissolvy the solution sprite! Let's open up a glass of sugar water and find out what's really inside."
+  },
+  "particle": {
+    "eyebrow": "Microscopic demo",
+    "title": "How do molecules or ions end up in the water?",
+    "subtitle": "Tap a button below to see how sugar and salt dissolve differently at the particle level.",
+    "sugarLabel": "Dissolve sugar",
+    "saltLabel": "Disolver sal",
+    "sugarDesc": "Las moléculas de azúcar no tienen carga. Cuando el azúcar se disuelve, moléculas completas se separan de la superficie del cristal, se rodean de moléculas de agua y se distribuyen uniformemente por el agua sin dividirse.",
+    "saltDesc": "La sal de mesa (cloruro de sodio) se divide en iones de sodio positivos (Na+) e iones de cloruro negativos (Cl-) al disolverse. Cada ion se rodea de moléculas de agua y se dispersa por todo el líquido, por lo que el agua salada puede conducir electricidad.",
+    "legendSugar": "Molécula de azúcar",
+    "legendNa": "Ion de sodio Na+",
+    "legendCl": "Ion de cloruro Cl-",
+    "note": "De cualquier forma, las partículas disueltas son demasiado pequeñas para verlas a simple vista, lo que es exactamente por qué una solución se ve uniforme, estable y clara."
+  },
+  "definitions": {
+    "eyebrow": "Conceptos clave",
+    "title": "Soluto, disolvente, solución: ¿quién es quién?",
+    "subtitle": "Aclara estos tres roles básicos primero; todo lo que calcules después depende de esta base.",
+    "items": [
+      {
+        "term": "Solute",
+        "definition": "The substance being dissolved. It can be a solid, a liquid or a gas.",
+        "example": "Example: the sugar in sugar water, the salt in salt water"
+      },
+      {
+        "term": "Solvent",
+        "definition": "The substance that does the dissolving. In middle school chemistry it is usually water.",
+        "example": "Example: the water in sugar water, the alcohol in an alcohol solution"
+      },
+      {
+        "term": "Solution",
+        "definition": "A uniform, stable mixture formed when a solute is evenly dispersed throughout a solvent.",
+        "example": "Example: sugar water = sugar (solute) + water (solvent)"
+      }
+    ]
+  },
+  "essence": {
+    "eyebrow": "La lógica subyacente",
+    "title": "La razón microscópica detrás de cada pista visible",
+    "subtitle": "El examen adora preguntar 'por qué'. Cada respuesta está en esta comparación.",
+    "macroLabel": "Lo que observas",
+    "microLabel": "Por qué sucede",
+    "rows": [
+      {
+        "macro": "Sugar water never separates or settles, even after a long time",
+        "micro": "Sugar molecules are already evenly spread between water molecules, and the forces between them stay balanced instead of clumping back together"
+      },
+      {
+        "macro": "Salt water feels transparent, with no visible salt grains",
+        "micro": "Dissolved salt becomes sodium and chloride ions only a few hundred picometers across, far smaller than visible light wavelengths, so light passes straight through"
+      },
+      {
+        "macro": "Stirring makes sugar dissolve faster",
+        "micro": "Stirring brings water molecules into contact with sugar molecules more often, speeding up how fast sugar molecules leave the surface and spread out"
+      },
+      {
+        "macro": "Sugar dissolves faster in hot water than in cold water",
+        "micro": "Higher temperature makes water molecules move faster, so they collide with and surround sugar molecules more effectively, speeding up diffusion"
+      }
+    ]
+  },
+  "mistakes": {
+    "eyebrow": "Errores comunes",
+    "title": "Las trampas en las que caen los estudiantes cada año",
+    "subtitle": "Aclara estos conceptos erróneos ahora y perderás menos puntos en el examen.",
+    "items": [
+      {
+        "title": "Thinking a 'solution' must be a liquid",
+        "description": "Not true. A solution does not have to form from liquids, an alloy such as a solid solution still counts as a solution. What matters is being uniform, stable, and made of two or more substances."
+      },
+      {
+        "title": "Thinking a cloudy liquid is also a solution",
+        "description": "Muddy water or milk show visible suspended particles and settle into layers over time, so they fail the 'uniform and stable' test. They are suspensions or emulsions, not solutions."
+      },
+      {
+        "title": "Thinking water is always the solvent",
+        "description": "When two liquids mix completely, the one present in the larger amount is usually called the solvent. In medical alcohol, for example, alcohol is the solvent because there is more of it than water."
+      },
+      {
+        "title": "Thinking a solution must be colorless",
+        "description": "A solution's color depends on its solute. Copper sulfate solution is blue and potassium permanganate solution is purple-red. Being colorless is never a requirement."
+      }
+    ]
+  },
+  "quiz": {
+    "eyebrow": "Autoevaluación",
+    "title": "Pruébate en tres minutos",
+    "subtitle": "Elige una respuesta y ve la explicación al instante. Una respuesta incorrecta es solo una oportunidad para cerrar la brecha.",
+    "progressLabel": "Completadas {answered} / {total} preguntas",
+    "scoreLabel": "¡Listo! Obtuviste {score} / {total} correctas",
+    "resetLabel": "Intentar de nuevo",
+    "correctFeedback": "¡Correcto!",
+    "incorrectFeedback": "No exactamente, la respuesta correcta está resaltada.",
+    "questions": [
+      {
+        "question": "Which statement about solutions is correct?",
+        "options": [
+          "A solution must be a colorless transparent liquid",
+          "The solute in a solution eventually settles to the bottom",
+          "A solution is a uniform, stable mixture formed when a solute disperses evenly through a solvent as molecules or ions",
+          "A solution can only be made from one solid and one liquid"
+        ],
+        "correctIndex": 2,
+        "explanation": "The defining feature of a solution is being uniform and stable. The solute spreads as molecules or ions, the color can vary, and the components are not limited to one solid plus one liquid."
+      },
+      {
+        "question": "You stir a spoonful of salt into water and it 'disappears'. Where did the salt actually go, at the particle level?",
+        "options": [
+          "The salt was broken down and vanished",
+          "The salt turned into gas and escaped",
+          "The salt's ions spread out between the water molecules, invisible but still present",
+          "The salt sank to the bottom, just too hard to see"
+        ],
+        "correctIndex": 2,
+        "explanation": "The salt has not vanished. It becomes sodium and chloride ions evenly spread between water molecules. The particles are too small to see, but mass is still conserved."
+      },
+      {
+        "question": "Which of the following is a true solution?",
+        "options": [
+          "Muddy water",
+          "Milk",
+          "Sugar water",
+          "A mixture of vegetable oil and water"
+        ],
+        "correctIndex": 2,
+        "explanation": "Muddy water, milk and oil-water mixtures all separate or settle over time, so they are not uniform and stable. Only sugar water is a true solution."
+      },
+      {
+        "question": "Which statement about the 'solvent' is correct?",
+        "options": [
+          "The solvent is always water",
+          "When two liquids mix completely, the one present in the larger amount is usually called the solvent",
+          "A solvent can never be a gas",
+          "A solution can only ever contain one solvent"
+        ],
+        "correctIndex": 1,
+        "explanation": "Water is the most common solvent but not the only one. When two liquids fully mix, the one in the larger amount is usually named the solvent, such as alcohol in medical alcohol."
+      }
+    ]
+  }
+}

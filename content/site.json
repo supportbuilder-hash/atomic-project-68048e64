@@ -1,0 +1,40 @@
+{
+  "brand": {
+    "name": "溶液学霸养成记",
+    "tagline": "动画拆解溶液本质，搞定中考计算综合题",
+    "logoUrl": "https://titoaistorageaccount.blob.core.windows.net/titoai-storage/logos/68048e64-23b0-4240-a8d3-b0ae7dcaa753/daf219e345584676b083baee2a697f75.jpg"
+  },
+  "navLinks": [
+    {
+      "key": "home",
+      "href": "/"
+    },
+    {
+      "key": "solution_essence",
+      "href": "/solution-essence"
+    },
+    {
+      "key": "solubility_curve",
+      "href": "/solubility-curve"
+    },
+    {
+      "key": "crystallization",
+      "href": "/crystallization"
+    },
+    {
+      "key": "concentration_calculation",
+      "href": "/concentration-calculation"
+    }
+  ],
+  "primaryCta": {
+    "key": "primary",
+    "href": "/solution-essence"
+  },
+  "footerColumns": [],
+  "socialLinks": [],
+  "motion": {
+    "intensity": 7
+  },
+  "navbarVariant": "split",
+  "footerVariant": "columns"
+}
