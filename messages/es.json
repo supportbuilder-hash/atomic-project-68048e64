@@ -1,24 +1,90 @@
 {
   "nav": {
     "home": "Home",
-    "solution_essence": "Solution Fundamentals",
+    "solution_essence": "Solution Essence Explained",
     "solubility_curve": "Solubility Curve",
     "crystallization": "Crystallization",
-    "concentration_calculation": "Concentration Calculation"
+    "concentration_calculation": "Concentration Calculation",
+    "exam_2026": "2026 Exam Analysis",
+    "exam_2027_prediction": "2027 Prediction",
+    "comprehensive_practice": "Comprehensive Practice",
+    "about_guide": "Guide & About"
+  },
+  "solubilityCurve": {
+    "hero": {
+      "eyebrow": "Topic 2 · Solubility Curve",
+      "title": "Solubility Curve: Reading Temperature and Solubility at a Glance",
+      "subtitle": "Learn to read every point, intersection, and trend on a solubility curve, and never fear a graph-based question again.",
+      "cta": "View Practice Questions"
+    },
+    "readingEyebrow": "Core Reading Skills",
+    "readingTitle": "Three Keys to Reading a Solubility Curve",
+    "readingSubtitle": "Master these reading rules first, then every graph question becomes a matter of locating the right point.",
+    "questionsEyebrow": "Practice and Analysis",
+    "questionsTitle": "Solubility Curve Practice Questions",
+    "questionsSubtitle": "Click a question to expand the full step-by-step solution and the key takeaway.",
+    "cta": {
+      "title": "After mastering the curve, challenge the crystallization topic",
+      "subtitle": "The solubility curve is the foundation for understanding crystallization methods. Continue learning for better results.",
+      "secondary": "View 2026 Exam Solutions"
+    },
+    "readingPoints": [
+      {
+        "title": "Points on the Curve",
+        "description": "Any point on the curve represents a saturated solution at that temperature; its y-value is exactly the solubility."
+      },
+      {
+        "title": "Points Below the Curve",
+        "description": "A point below the curve represents an unsaturated solution — more solute could still dissolve at that temperature."
+      },
+      {
+        "title": "Intersection Points",
+        "description": "Where two curves cross, the two substances share the same solubility at that temperature — a common source of exam traps."
+      }
+    ],
+    "questions": [
+      {
+        "question": "20℃时，甲物质的溶解度为40g。将20g甲加入50g水中充分搅拌后，所得溶液是否饱和？若不饱和，还能溶解多少甲？",
+        "steps": [
+          "第一步：根据溶解度定义，50g水中最多能溶解的甲的质量 = 40×50/100 = 20g。",
+          "第二步：已加入20g甲，恰好等于50g水能溶解的最大量。",
+          "第三步：因此该溶液恰好饱和，无法再溶解更多甲。"
+        ],
+        "answer": "溶液恰好饱和，不能再溶解甲。关键是先算出该温度下给定水量的最大溶解量，再与实际加入量比较。"
+      },
+      {
+        "question": "甲、乙两物质的溶解度曲线在30℃处相交。有人说“30℃时甲、乙两溶液的溶质质量分数一定相等”，这个说法对吗？",
+        "steps": [
+          "第一步：交点说明30℃时甲、乙两物质的溶解度数值相等。",
+          "第二步：但溶质质量分数是否相等，取决于两溶液是否都恰好是该温度下的饱和溶液。",
+          "第三步：若两溶液均为不饱和溶液，质量分数可以任意不同，不一定相等。"
+        ],
+        "answer": "说法不正确。只有当两溶液都是30℃下的饱和溶液时，质量分数才相等；这是易错的重要辨析点。"
+      },
+      {
+        "question": "某物质的溶解度曲线随温度升高而显著上升。若将该物质的热饱和溶液降温，观察到的现象是什么？",
+        "steps": [
+          "第一步：溶解度随温度升高而增大，说明降温时溶解度会减小。",
+          "第二步：原来溶解的溶质量超过了低温下的最大溶解量。",
+          "第三步：多余的溶质会以晶体形式析出，这就是冷却结晶的原理。"
+        ],
+        "answer": "会观察到晶体析出。这正是冷却结晶适用于溶解度受温度影响大的物质的原因。"
+      }
+    ]
   },
   "cta": {
     "primary": "Start Learning"
   },
   "footer": {
-    "tagline": "Animated breakdown of solution fundamentals to master middle school exam calculation problems",
+    "tagline": "Animated breakdown of solution principles, master middle school calculation problems",
     "rights": "All rights reserved."
   },
   "crystallization": {
     "intro": {
       "eyebrow": "Topic 4 · Crystallization",
       "title": "Crystallization: Making Solutes Visible Again",
-      "subtitle": "When a solution can no longer dissolve more solute, excess solute reappears as crystals—this is crystallization.",
-      "description": "Crystallization is the process of extracting solute crystals from a solution. The core principle is to reduce the solute's solubility so that the actual dissolved amount exceeds the maximum solubility at that temperature (saturation solubility), causing the excess to precipitate as crystals. Based on how solubility is reduced, crystallization is divided into two types: evaporative crystallization and cooling crystallization.",
+      "subtitle": "When a solution can no longer dissolve more solute, excess solute reappears as crystals. This is crystallization.",
+      "description": "Crystallization is the process of extracting solute crystals from a solution. The core principle is to reduce the solubility of the solute so that the actual dissolved amount exceeds the maximum solubility at that temperature (saturation solubility), and the excess precipitates as crystals. Based on different methods of reducing solubility, crystallization is divided into two main types: evaporative crystallization and cooling crystallization.",
       "points": [
         {
           "title": "蒸发结晶",
@@ -35,14 +101,14 @@
       ]
     },
     "demoHeading": {
-      "title": "Animated Demonstration: Understanding Crystallization Like Watching a Cartoon",
+      "title": "Animated Demonstration: Understand Crystallization Like Watching a Cartoon",
       "subtitle": "The left and right sides show the complete process of evaporative and cooling crystallization respectively. Pay attention to changes in liquid level and crystal formation."
     },
     "evaporation": {
       "title": "Evaporative Crystallization",
       "subtitle": "Liquid level drops, crystals precipitate",
-      "description": "Continuous heating of the solution causes water to evaporate and solute concentration to increase. When concentration exceeds the solubility at that temperature, excess solute precipitates as crystals and accumulates at the container bottom.",
-      "note": "Suitable for substances with low temperature-dependent solubility, such as extracting sodium chloride from seawater by solar evaporation.",
+      "description": "Continuously heat the solution as water evaporates and solute concentration increases. When concentration exceeds the solubility at that temperature, excess solute precipitates as crystals and accumulates at the bottom of the container.",
+      "note": "Suitable for substances with low temperature dependence of solubility, such as extracting sodium chloride from seawater by solar evaporation.",
       "steps": [
         "① 加热溶液,水分子不断变成水蒸气逸出",
         "② 液面持续下降,剩余溶质浓度越来越高",
@@ -54,7 +120,7 @@
       "title": "Cooling Crystallization",
       "subtitle": "Temperature drops, crystals form",
       "description": "Slowly cool a hot saturated solution. As temperature decreases, solute solubility decreases. Previously dissolved solute can no longer remain in solution and precipitates as crystals.",
-      "note": "Suitable for substances with high temperature-dependent solubility, such as purifying potassium nitrate from a mixed solution of potassium nitrate and sodium chloride.",
+      "note": "Suitable for substances with high temperature dependence of solubility, such as purifying potassium nitrate from a mixture of potassium nitrate and sodium chloride solutions.",
       "steps": [
         "① 先加热配制成高温下的饱和溶液",
         "② 缓慢冷却,温度不断下降",
@@ -65,13 +131,13 @@
     "comparison": {
       "eyebrow": "Method Comparison",
       "title": "Evaporative Crystallization vs. Cooling Crystallization",
-      "subtitle": "These methods differ in principle and application. Exam questions often require you to accurately determine which method to use.",
+      "subtitle": "The two methods differ in principle and application. Entrance exams often require you to accurately judge which one to use.",
       "headers": {
         "dimension": "Comparison Dimension",
         "evaporation": "Evaporative Crystallization",
         "cooling": "Cooling Crystallization"
       },
-      "legend": "Marks the comparison points most prone to errors and most frequently tested in exams",
+      "legend": "Marks the comparison points most prone to errors and most frequently tested in entrance exams",
       "rows": [
         {
           "dimension": "基本原理",
@@ -113,8 +179,8 @@
     },
     "examples": {
       "eyebrow": "Real-World Applications",
-      "title": "Crystallization Applications in Daily Life and Industry",
-      "subtitle": "Once you understand the principles, these real-world scenarios will become clear.",
+      "title": "Applications of Crystallization in Life and Industry",
+      "subtitle": "Once you understand the principles, these real-world scenarios will become crystal clear.",
       "items": [
         {
           "title": "海水晒盐",
@@ -143,9 +209,9 @@
       ]
     },
     "practice": {
-      "eyebrow": "Calculation and Application",
-      "title": "Crystallization Comprehensive Calculation Practice",
-      "subtitle": "Click on questions to expand detailed solution steps. Perfect for practicing from scratch by following the reasoning.",
+      "eyebrow": "Calculations & Applications",
+      "title": "Comprehensive Crystallization Calculation Practice",
+      "subtitle": "Click on questions to expand detailed solution steps. Perfect for practicing from scratch by following the logic.",
       "items": [
         {
           "question": "20℃时,硝酸钾的溶解度为31.6克。现有80℃时的硝酸钾饱和溶液200克,冷却到20℃,最多能析出多少克硝酸钾晶体?已知80℃时硝酸钾溶解度为169克。",
@@ -182,19 +248,19 @@
   },
   "home": {
     "hero": {
-      "eyebrow": "Grade 9 Chemistry · Solution Topic",
+      "eyebrow": "Grade 9 Chemistry · Solutions Unit",
       "titlePrefix": "Master the",
-      "titleHighlight": "fundamentals",
-      "titleSuffix": "of solutions and follow animations to understand every difficult problem from a molecular perspective",
-      "subtitle": "Learn from scratch how solutes disperse uniformly in solvents. Use visual animations to break down solubility curves, crystallization, and concentration calculations. Combined with curated real exam questions and prediction analysis, master the calculation problems that make the biggest difference in Shanghai middle school exams.",
-      "primaryCta": "Enter the Solution Essence Course",
-      "secondaryCta": "View Real Exam Analysis",
-      "imageAlt": "Junior high school student conducting chemistry solution experiment in class"
+      "titleHighlight": "essence",
+      "titleSuffix": "of solutions and solve every difficult problem by watching animations at the molecular level",
+      "subtitle": "Starting from basics, we explain how solutes disperse uniformly in solvents. Using visual animations to break down solubility curves, crystallization, and concentration calculations, combined with real exam questions and prediction analysis, we help you ace the calculation problems that make the biggest difference in Shanghai's entrance exam.",
+      "primaryCta": "Enter the Solutions Essence Course",
+      "secondaryCta": "View Real Exam Solutions",
+      "imageAlt": "Grade 9 students conducting chemistry solution experiments in class"
     },
     "painPoints": {
-      "eyebrow": "Why Solutions Always Cost Points",
-      "title": "Simple-looking solutions hide these cognitive traps",
-      "subtitle": "Many students treat solutions as rote memorization. Once a question changes context or shows a different image, they don't know where to start. Find the bottleneck first, then break through it with targeted solutions.",
+      "eyebrow": "Why Solutions Always Cost You Points",
+      "title": "These Hidden Pitfalls in Seemingly Simple Solutions",
+      "subtitle": "Many students treat solutions as rote memorization. Once a question changes context or format, they don't know where to start. Find your bottleneck first, then break through it strategically.",
       "items": [
         {
           "title": "溶质真的「消失」了吗",
@@ -215,9 +281,9 @@
       ]
     },
     "modules": {
-      "eyebrow": "Four Major Topics, Layer by Layer Breakdown",
-      "title": "Learning pathway designed by knowledge logic",
-      "subtitle": "From essential concepts to comprehensive calculation problems, each topic includes animated demonstrations and targeted practice. Perfect for beginners building a complete system from scratch.",
+      "eyebrow": "Four Major Units, Layer by Layer",
+      "title": "A Learning Path Designed by Knowledge Logic",
+      "subtitle": "From core concepts to comprehensive calculation problems, each unit includes animations and targeted practice. Perfect for beginners building a complete knowledge system from scratch.",
       "thumbnailAlt": "Colorful solution beakers in a laboratory",
       "enter": "Start Learning",
       "items": [
@@ -244,17 +310,17 @@
       ]
     },
     "essenceDemo": {
-      "eyebrow": "Visible Dissolution Process",
-      "title": "One animation shows how solutes \"move into\" the solvent",
-      "subtitle": "Orange squares represent solute particles, light dots represent water molecules. Click the button to watch how solute particles are surrounded by water molecules, broken apart, and evenly dispersed throughout the solution. This is the microscopic truth of solutions—not \"disappearing.\"",
+      "eyebrow": "Dissolution Process You Can See",
+      "title": "One Animation Shows How Solutes \"Move Into\" Solvents",
+      "subtitle": "Orange squares represent solute particles, light dots represent water molecules. Click the button to observe how solute particles are surrounded by water molecules, broken apart, and dispersed uniformly throughout the solution. This is the microscopic truth of solutions—not \"disappearing.\"",
       "toggleButton": "Toggle Dissolution State",
-      "captionClustered": "Current state: Solute particles clustered as solid, not yet dispersed.",
-      "captionDissolved": "Current state: Solute surrounded by water molecules, evenly dispersed throughout the solution."
+      "captionClustered": "Current state: Solute particles are clustered as solid, not yet dispersed.",
+      "captionDissolved": "Current state: Solute particles are surrounded by water molecules, uniformly dispersed throughout the solution."
     },
     "exam2026": {
       "eyebrow": "Real Exam Practice",
-      "title": "2026 Shanghai Middle School Entrance Exam Solution Questions & Analysis",
-      "subtitle": "Selected real exam questions based on Shanghai's solution topic exam style. Each question is broken down step-by-step, with answers and explanations presented together to help you master the scoring key points.",
+      "title": "2026 Shanghai Entrance Exam Solutions: Selected Real Questions with Solutions",
+      "subtitle": "Selected real questions organized around Shanghai's entrance exam style for the solutions unit. Each question breaks down the approach, with answers and explanations presented together to help you grasp the scoring key points.",
       "difficultyLabel": "Difficulty {level} / 5 stars",
       "items": [
         {
@@ -278,9 +344,9 @@
       ]
     },
     "predict2027": {
-      "eyebrow": "Exam Prediction",
-      "title": "2027 Shanghai Middle School Entrance Exam Solution Predicted Questions & Analysis",
-      "subtitle": "Based on recent exam trends and the difficulty progression of comprehensive calculation problems, we predict the question types likely to appear in 2027, helping you adapt to the exam direction in advance.",
+      "eyebrow": "Prediction Analysis",
+      "title": "2027 Shanghai Entrance Exam Solutions Unit: Predicted Questions with Solutions",
+      "subtitle": "Combining recent exam trends and the difficulty trajectory of comprehensive calculation problems, we forecast the question types likely to appear in 2027 to help you adapt to the direction of exam design in advance.",
       "difficultyLabel": "Difficulty {level} / 5 stars",
       "items": [
         {
@@ -304,7 +370,7 @@
       ]
     },
     "stats": {
-      "title": "One-stop coverage of all solution topic exam points",
+      "title": "One-stop coverage of all key points in the solutions topic",
       "items": [
         {
           "value": "4",
@@ -325,11 +391,11 @@
       ]
     },
     "finalCta": {
-      "title": "Start now and turn solutions into your scoring specialty",
-      "subtitle": "Follow animations step-by-step to build solid understanding of solution essentials, then test your mastery with real exam and predicted questions.",
-      "primaryCta": "Start Learning Solution Essentials",
-      "secondaryCta": "Challenge Concentration Calculation Problems",
-      "imageAlt": "Student writing on chemistry exam paper at desk"
+      "title": "Start now and turn solutions into a high-scoring topic",
+      "subtitle": "Follow the animations step by step to build a solid understanding of solution fundamentals, then test your mastery with real exam questions and prediction problems.",
+      "primaryCta": "Start learning solution fundamentals",
+      "secondaryCta": "Challenge concentration calculation problems",
+      "imageAlt": "Student writing on a chemistry exam paper at a desk"
     }
   },
   "hero": {
@@ -344,18 +410,18 @@
     "title": "How do molecules or ions end up in the water?",
     "subtitle": "Tap a button below to see how sugar and salt dissolve differently at the particle level.",
     "sugarLabel": "Dissolve sugar",
-    "saltLabel": "Disolver sal",
-    "sugarDesc": "Las moléculas de azúcar no tienen carga. Cuando el azúcar se disuelve, moléculas completas se separan de la superficie del cristal, se rodean de moléculas de agua y se distribuyen uniformemente por el agua sin dividirse.",
-    "saltDesc": "La sal de mesa (cloruro de sodio) se divide en iones de sodio positivos (Na+) e iones de cloruro negativos (Cl-) al disolverse. Cada ion se rodea de moléculas de agua y se dispersa por todo el líquido, por lo que el agua salada puede conducir electricidad.",
-    "legendSugar": "Molécula de azúcar",
-    "legendNa": "Ion de sodio Na+",
-    "legendCl": "Ion de cloruro Cl-",
-    "note": "De cualquier forma, las partículas disueltas son demasiado pequeñas para verlas a simple vista, lo que es exactamente por qué una solución se ve uniforme, estable y clara."
+    "saltLabel": "Dissolve salt",
+    "sugarDesc": "Sugar molecules carry no charge. When sugar dissolves, whole molecules break away from the crystal surface, get surrounded by water molecules, and spread evenly through the water without splitting apart.",
+    "saltDesc": "Table salt (sodium chloride) splits into positive sodium ions (Na+) and negative chloride ions (Cl-) as it dissolves. Each ion is surrounded by water molecules and spreads throughout the liquid, which is why salt water can conduct electricity.",
+    "legendSugar": "Sugar molecule",
+    "legendNa": "Sodium ion Na+",
+    "legendCl": "Chloride ion Cl-",
+    "note": "Either way, the dissolved particles are far too small to see with the naked eye, which is exactly why a solution looks uniform, stable and clear."
   },
   "definitions": {
-    "eyebrow": "Conceptos clave",
-    "title": "Soluto, disolvente, solución: ¿quién es quién?",
-    "subtitle": "Aclara estos tres roles básicos primero; todo lo que calcules después depende de esta base.",
+    "eyebrow": "Core concepts",
+    "title": "Solute, solvent, solution: who is who?",
+    "subtitle": "Sort out these three basic roles first, everything you calculate later depends on this foundation.",
     "items": [
       {
         "term": "Solute",
@@ -375,11 +441,11 @@
     ]
   },
   "essence": {
-    "eyebrow": "La lógica subyacente",
-    "title": "La razón microscópica detrás de cada pista visible",
-    "subtitle": "El examen adora preguntar 'por qué'. Cada respuesta está en esta comparación.",
-    "macroLabel": "Lo que observas",
-    "microLabel": "Por qué sucede",
+    "eyebrow": "The underlying logic",
+    "title": "The microscopic reason behind every visible clue",
+    "subtitle": "The exam loves asking 'why'. Every answer is in this comparison.",
+    "macroLabel": "What you observe",
+    "microLabel": "Why it happens",
     "rows": [
       {
         "macro": "Sugar water never separates or settles, even after a long time",
@@ -400,9 +466,9 @@
     ]
   },
   "mistakes": {
-    "eyebrow": "Errores comunes",
-    "title": "Las trampas en las que caen los estudiantes cada año",
-    "subtitle": "Aclara estos conceptos erróneos ahora y perderás menos puntos en el examen.",
+    "eyebrow": "Common mistakes",
+    "title": "The traps students fall into every single year",
+    "subtitle": "Clear these misconceptions now and you will lose fewer points on test day.",
     "items": [
       {
         "title": "Thinking a 'solution' must be a liquid",
@@ -423,11 +489,11 @@
     ]
   },
   "quiz": {
-    "eyebrow": "Autoevaluación",
-    "title": "Pruébate en tres minutos",
-    "subtitle": "Elige una respuesta y ve la explicación al instante. Una respuesta incorrecta es solo una oportunidad para cerrar la brecha.",
-    "progressLabel": "Completadas {answered} / {total} preguntas",
-    "scoreLabel": "¡Listo! Obtuviste {score} / {total} correctas",
+    "eyebrow": "Self-check",
+    "title": "Test yourself in three minutes",
+    "subtitle": "Pick an answer and see the explanation instantly. A wrong answer is just a chance to fix the gap.",
+    "progressLabel": "Completed {answered} / {total} questions",
+    "scoreLabel": "All done! You got {score} / {total} correct",
     "resetLabel": "Intentar de nuevo",
     "correctFeedback": "¡Correcto!",
     "incorrectFeedback": "No exactamente, la respuesta correcta está resaltada.",
@@ -477,5 +543,286 @@
         "explanation": "Water is the most common solvent but not the only one. When two liquids fully mix, the one in the larger amount is usually named the solvent, such as alcohol in medical alcohol."
       }
     ]
+  },
+  "exam2026": {
+    "hero": {
+      "eyebrow": "Examen de Shanghái 2026 · Soluciones",
+      "title": "Preguntas de la Solución del Examen de Shanghái 2026, Completamente Explicadas",
+      "subtitle": "Una colección seleccionada de preguntas sobre soluciones del examen de secundaria de Shanghái 2026, cada una desglosada en enfoque, razonamiento paso a paso y el punto exacto donde generalmente se pierden puntos.",
+      "cta": "Ver Soluciones"
+    },
+    "intro": {
+      "title": "Cómo usar este conjunto de análisis",
+      "description": "Cada pregunta a continuación se presenta con su etiqueta de tema, una calificación de dificultad de cinco estrellas, el texto de la pregunta original, un recorrido completo del enfoque de resolución y una nota dedicada al error más común. Lee el enfoque antes de verificar la trampa, luego intenta derivar la respuesta por ti mismo."
+    },
+    "questions": {
+      "eyebrow": "Soluciones Detalladas",
+      "subtitle": "Cada pregunta analizada con razonamiento, pasos y errores comunes resaltados.",
+      "title": "Preguntas del Examen y Soluciones"
+    },
+    "cta": {
+      "secondary": "Explorar Más Temas",
+      "subtitle": "Fortalece tu base con desgloses de problemas detallados.",
+      "title": "Profundiza tu Comprensión"
+    },
+    "overview_eyebrow": "Análisis del Examen",
+    "overview_paragraph1": "El Examen de Química de Secundaria de Shanghái 2026 presentó preguntas enfocadas en soluciones que probaban la comprensión conceptual y las habilidades de cálculo. Esta sección proporciona un análisis exhaustivo de cada problema con soluciones paso a paso.",
+    "overview_paragraph2": "Aprende el razonamiento detrás de cada respuesta, identifica las trampas comunes y construye confianza para tu propia preparación del examen.",
+    "overview_title": "Descripción General del Examen 2026",
+    "trends_eyebrow": "Información Clave",
+    "trends_subtitle": "Temas recurrentes y áreas de enfoque del examen de este año.",
+    "trends_title": "Tendencias del Examen"
+  },
+  "exam2027": {
+    "hero": {
+      "eyebrow": "Examen de Shanghái 2027 · Predicción",
+      "title": "Preguntas de la Solución del Examen de Shanghái 2027: Predicción y Estrategia",
+      "subtitle": "Basado en patrones de preguntas recientes, aquí hay una predicción prospectiva de preguntas de tema de solución probables para 2027, emparejadas con una estrategia de respuesta concreta para cada una.",
+      "cta": "Ver Predicciones",
+      "imageAlt": "Análisis de predicción del examen 2027"
+    },
+    "cta": {
+      "subtitle": "Construye tu estrategia con tipos de preguntas predichas y soluciones.",
+      "title": "Prepárate con Confianza"
+    },
+    "levelLabel": "Dificultad",
+    "predictionsEyebrow": "Preguntas Predichas",
+    "predictionsSubtitle": "Basado en patrones históricos y tendencias curriculares, estas preguntas probablemente aparezcan.",
+    "predictionsTitle": "Preguntas Predichas 2027",
+    "strategyLabel": "Estrategia",
+    "trendsEyebrow": "Análisis de Patrones",
+    "trendsSubtitle": "Información de exámenes anteriores para pronosticar tipos de preguntas 2027.",
+    "trendsTitle": "Tendencias Predichas",
+    "trends": [
+      {
+        "title": "Multi-step scenario questions",
+        "description": "Recent exams increasingly chain dissolving, cooling, filtering and calculating into one continuous real-world scenario instead of testing each step in isolation."
+      },
+      {
+        "title": "Graph-to-calculation transfer",
+        "description": "More questions require reading numeric data directly off a solubility curve, then feeding that data into a mass-fraction or crystallization calculation."
+      },
+      {
+        "title": "Concept traps over pure computation",
+        "description": "Examiners are shifting weight toward catching conceptual confusions, such as equal solubility not implying equal mass fraction, rather than rewarding memorized formulas alone."
+      },
+      {
+        "title": "Reverse-direction calculations",
+        "description": "Instead of always solving forward (start state to end state), questions increasingly give the end state and ask students to reconstruct the starting quantities."
+      }
+    ],
+    "predictions": [
+      {
+        "topic": "Dissolve + cool + filter + yield",
+        "level": 5,
+        "question": "Predicted format: given a solubility curve, describe a sequence of heating to dissolve, cooling to crystallize, filtering, then calculating the theoretical yield of crystals, followed by a question asking why the actual yield measured in the lab is lower than the theoretical value.",
+        "strategy": "Practice extracting solubility values at two different temperatures from the curve first, then apply the standard cooling-crystallization formula. For the yield gap, prepare explanations such as incomplete cooling, crystals lost during filtration, or solution residue left on the filter paper."
+      },
+      {
+        "topic": "Curve intersection reasoning",
+        "level": 4,
+        "question": "Predicted format: given the intersection point of two solubility curves, ask whether the two solutions could have equal mass fractions at that temperature and why, followed by which solution's mass fraction changes faster as temperature rises further.",
+        "strategy": "At the intersection, solubilities are equal, so two saturated solutions at that temperature do have equal mass fractions, but two unsaturated solutions do not necessarily. State this distinction explicitly rather than assuming equal solubility always means equal concentration."
+      },
+      {
+        "topic": "Reverse dilution calculation",
+        "level": 5,
+        "question": "Predicted format: given the mass fraction and mass of a solution after dilution plus the mass of water added, work backward to find the mass fraction or mass of the original solution before dilution.",
+        "strategy": "Set up an equation using the single unbreakable rule: solute mass is conserved through dilution. Define the unknown as a variable, write the equation from the diluted state, and solve algebraically instead of trying to recall a dedicated reverse formula."
+      }
+    ]
+  },
+  "practice": {
+    "hero": {
+      "eyebrow": "Práctica Integral",
+      "title": "Práctica de Cálculo Mixto en Todos los Niveles de Dificultad",
+      "subtitle": "Fracción de masa, solubilidad y cristalización combinadas en un conjunto de práctica calificado, desde preguntas de calentamiento hasta desafíos de nivel de examen completo, cada uno con una solución paso a paso completa."
+    },
+    "cta": {
+      "subtitle": "Desafíate con problemas de todos los niveles de dificultad.",
+      "title": "¿Listo para Probar tus Habilidades?"
+    },
+    "ctaExam2026": "Ver Examen 2026",
+    "ctaExam2027": "Ver Predicciones 2027",
+    "levelsEyebrow": "Aprendizaje Estructurado",
+    "levelsSubtitle": "Progresa de problemas fundamentales a avanzados.",
+    "levelsTitle": "Práctica por Dificultad",
+    "questionsEyebrow": "Entrenamiento Integral",
+    "questionsSubtitle": "Problemas integrados que cubren fracción de masa de soluto, solubilidad y cristalización.",
+    "questionsTitle": "Problemas de Práctica Integrada",
+    "levels": [
+      {
+        "label": "Foundation",
+        "description": "Single-concept questions that build confidence with the core mass-fraction and solubility formulas before combining them."
+      },
+      {
+        "label": "Intermediate",
+        "description": "Two concepts combined in one question, such as solubility plus mass fraction, requiring you to track two quantities at once."
+      },
+      {
+        "label": "Challenge",
+        "description": "Full multi-step scenarios mixing dissolving, crystallization and concentration, matching the hardest questions seen on the real exam."
+      }
+    ],
+    "questions": [
+      {
+        "level": "Foundation",
+        "question": "50 g of sugar is dissolved completely into 200 g of water. What is the mass fraction of the resulting solution?",
+        "steps": [
+          "Identify the solute mass (sugar) = 50 g and the solvent mass (water) = 200 g.",
+          "Total solution mass = solute mass + solvent mass = 50 + 200 = 250 g.",
+          "Mass fraction = solute mass ÷ solution mass × 100% = 50 ÷ 250 × 100% = 20%."
+        ],
+        "answer": "The mass fraction of the sugar solution is 20%."
+      },
+      {
+        "level": "Foundation",
+        "question": "At 25°C, the solubility of substance X is 40 g. How many grams of X are needed to make a saturated solution with 150 g of water at 25°C?",
+        "steps": [
+          "Solubility 40 g means 100 g of water dissolves at most 40 g of X at 25°C.",
+          "Set up a proportion: 40 g X / 100 g water = y g X / 150 g water.",
+          "Solve: y = 40 × 150 ÷ 100 = 60 g."
+        ],
+        "answer": "60 g of substance X is needed to saturate 150 g of water at 25°C."
+      },
+      {
+        "level": "Intermediate",
+        "question": "At 30°C, substance Y has a solubility of 45 g. 60 g of Y is added to 100 g of water at 30°C and stirred well. What is the mass fraction of the resulting solution?",
+        "steps": [
+          "Check whether 60 g can fully dissolve: maximum dissolvable amount is 45 g per 100 g water, so only 45 g dissolves and 15 g remains undissolved solid.",
+          "Solution mass = water mass + dissolved solute mass = 100 + 45 = 145 g.",
+          "Mass fraction = 45 ÷ 145 × 100% ≈ 31.0%."
+        ],
+        "answer": "The mass fraction is approximately 31.0%; the leftover 15 g of undissolved solid is not part of the solution."
+      },
+      {
+        "level": "Intermediate",
+        "question": "A 300 g solution has a mass fraction of 12%. If 100 g of water evaporates, what is the new mass fraction, assuming no solute precipitates?",
+        "steps": [
+          "Solute mass stays constant through evaporation: 300 × 12% = 36 g.",
+          "New solution mass = original mass − evaporated water = 300 − 100 = 200 g.",
+          "New mass fraction = 36 ÷ 200 × 100% = 18%."
+        ],
+        "answer": "The new mass fraction after evaporating 100 g of water is 18%."
+      },
+      {
+        "level": "Challenge",
+        "question": "At 80°C, the solubility of potassium nitrate is 169 g, and at 20°C it is 31.6 g. A 200 g saturated potassium nitrate solution at 80°C is cooled to 20°C. How many grams of crystals precipitate?",
+        "steps": [
+          "At 80°C, every 269 g of saturated solution (169 g solute + 100 g water) contains 169 g of solute.",
+          "For 200 g of solution: solute mass = 200 × 169 ÷ 269 ≈ 125.7 g, so water mass ≈ 200 − 125.7 = 74.3 g.",
+          "At 20°C, 74.3 g of water can dissolve at most 74.3 × 31.6 ÷ 100 ≈ 23.5 g of potassium nitrate.",
+          "Crystals precipitated = original solute mass − solute still dissolvable at 20°C = 125.7 − 23.5 ≈ 102.2 g."
+        ],
+        "answer": "Approximately 102.2 g of potassium nitrate crystals precipitate after cooling."
+      },
+      {
+        "level": "Challenge",
+        "question": "50 g of a mixture of sodium chloride and potassium nitrate is dissolved in 100 g of hot water to form a saturated solution. After cooling and filtering, 28 g of potassium nitrate crystals are obtained, and no sodium chloride precipitates. At 20°C sodium chloride's solubility is 36 g, and the filtrate is exactly saturated with both substances at 20°C. Estimate the mass fraction of sodium chloride in the original 50 g mixture.",
+        "steps": [
+          "Since sodium chloride's solubility barely changes with temperature, the 28 g precipitate is entirely potassium nitrate, not sodium chloride.",
+          "At 20°C the remaining water (100 g minus whatever is tied up in the mixture) still holds dissolved potassium nitrate at saturation; use the solubility data for the dissolved components to back out the total potassium nitrate originally present.",
+          "Sodium chloride mass = 50 g − total potassium nitrate mass, since sodium chloride never precipitates out in this scenario.",
+          "Mass fraction of sodium chloride = sodium chloride mass ÷ 50 g × 100%."
+        ],
+        "answer": "The key technique is isolating the component that does not precipitate (sodium chloride) and using the difference method: whatever is not accounted for by the precipitated and still-dissolved potassium nitrate must be sodium chloride."
+      }
+    ]
+  },
+  "guide": {
+    "hero": {
+      "eyebrow": "Guía y Acerca de",
+      "title": "Cómo Usar Este Sitio, Más Estrategia de Estudio para Química de 9º Grado",
+      "subtitle": "Una breve orientación del sitio completo, hábitos de estudio prácticos para la unidad de soluciones, un mapa de conocimiento de cómo se conectan todos los temas, y respuestas a las preguntas que más hacen los estudiantes."
+    },
+    "tips": [
+      {
+        "title": "Start from the particle animation, not the formula",
+        "description": "Before memorizing any calculation formula, go through the Solution Fundamentals page and watch how solute particles actually disperse. Calculation mistakes usually trace back to a shaky mental picture, not a forgotten formula."
+      },
+      {
+        "title": "Treat the solubility curve as a data table, not a picture",
+        "description": "Practice pulling exact numeric values off the curve for at least two temperatures before touching any calculation question. Being able to read the graph quickly removes half the difficulty of curve-based problems."
+      },
+      {
+        "title": "Always write out solute mass as the one constant",
+        "description": "In every dilution, mixing, or evaporation problem, solute mass is the single quantity that does not change. Writing this down first prevents nearly every careless mistake in multi-step calculations."
+      },
+      {
+        "title": "Review your pitfalls, not just your correct answers",
+        "description": "After finishing a practice set, reread the pitfall notes on every question you got wrong, and keep a short list of your own recurring mistakes to check before the next exam."
+      }
+    ],
+    "mindmap": [
+      {
+        "node": "Solution Fundamentals",
+        "children": [
+          "Solute, solvent, solution roles",
+          "Particle-level dissolving process",
+          "Common misconceptions"
+        ]
+      },
+      {
+        "node": "Solubility Curve",
+        "children": [
+          "Reading values at a given temperature",
+          "Saturated vs unsaturated solutions",
+          "Comparing two substances"
+        ]
+      },
+      {
+        "node": "Crystallization",
+        "children": [
+          "Evaporative crystallization",
+          "Cooling crystallization",
+          "Choosing the right method"
+        ]
+      },
+      {
+        "node": "Concentration Calculation",
+        "children": [
+          "Mass fraction formula",
+          "Dilution and mixing",
+          "Multi-step combined problems"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Which page should I start with if I have never studied solutions before?",
+        "answer": "Start with Solution Fundamentals to build the correct particle-level picture, then move to Solubility Curve, Crystallization, and finally Concentration Calculation, since each later topic depends on the one before it."
+      },
+      {
+        "question": "How should I split my time between the 2026 exam analysis and the 2027 predictions?",
+        "answer": "Work through the 2026 analysis first since it reflects confirmed question styles, then use the 2027 predictions as a stretch exercise once you can solve the 2026 questions without looking at the analysis."
+      },
+      {
+        "question": "I keep making arithmetic mistakes even when my approach is correct. What should I do?",
+        "answer": "Write out every intermediate quantity with its unit instead of chaining calculations in your head, and double-check whether a substance fully dissolves before using its mass in a mass-fraction calculation."
+      },
+      {
+        "question": "How many times should I redo the Comprehensive Practice questions?",
+        "answer": "Redo each question at least twice: once right after reading the solution, and once a few days later without looking at the steps, to confirm the method has actually stuck rather than just being recognized."
+      }
+    ]
+  },
+  "concentration": {
+    "cta": {
+      "secondary": "Ver Todos los Temas",
+      "subtitle": "Domina los cálculos de fracción de masa de soluto con ejemplos guiados.",
+      "title": "¿Listo para Practicar?"
+    },
+    "formulasEyebrow": "Conceptos Clave",
+    "formulasSubtitle": "Fórmulas esenciales y sus aplicaciones en química de soluciones.",
+    "formulasTitle": "Fórmulas Importantes",
+    "hero": {
+      "cta": "Comenzar a Aprender",
+      "eyebrow": "Química de Soluciones",
+      "subtitle": "Comprende la fracción de masa de soluto, solubilidad y cristalización a través de explicaciones claras y ejemplos resueltos.",
+      "title": "Concentración y Solubilidad"
+    },
+    "questionsEyebrow": "Problemas de Práctica",
+    "questionsSubtitle": "Soluciones paso a paso de preguntas comunes de examen.",
+    "questionsTitle": "Preguntas de Ejemplo"
   }
 }

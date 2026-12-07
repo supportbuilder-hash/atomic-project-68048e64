@@ -24,6 +24,22 @@
     {
       "key": "concentration_calculation",
       "href": "/concentration-calculation"
+    },
+    {
+      "key": "exam_2026",
+      "href": "/exam-2026"
+    },
+    {
+      "key": "exam_2027_prediction",
+      "href": "/exam-2027-prediction"
+    },
+    {
+      "key": "comprehensive_practice",
+      "href": "/comprehensive-practice"
+    },
+    {
+      "key": "about_guide",
+      "href": "/about-guide"
     }
   ],
   "primaryCta": {

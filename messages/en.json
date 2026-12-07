@@ -4,7 +4,73 @@
     "solution_essence": "溶液本质讲解",
     "solubility_curve": "溶解度曲线",
     "crystallization": "结晶专题",
-    "concentration_calculation": "浓度计算"
+    "concentration_calculation": "浓度计算",
+    "exam_2026": "2026 Exam Analysis",
+    "exam_2027_prediction": "2027 Prediction",
+    "comprehensive_practice": "Comprehensive Practice",
+    "about_guide": "Guide & About"
+  },
+  "solubilityCurve": {
+    "hero": {
+      "eyebrow": "专题二 · 溶解度曲线",
+      "title": "Solubility Curve: Reading Temperature and Solubility at a Glance",
+      "subtitle": "Learn to read every point, intersection, and trend on a solubility curve, and never fear a graph-based question again.",
+      "cta": "View Practice Questions"
+    },
+    "readingEyebrow": "Core Reading Skills",
+    "readingTitle": "Three Keys to Reading a Solubility Curve",
+    "readingSubtitle": "Master these reading rules first, then every graph question becomes a matter of locating the right point.",
+    "readingPoints": [
+      {
+        "title": "Points on the Curve",
+        "description": "Any point on the curve represents a saturated solution at that temperature; its y-value is exactly the solubility."
+      },
+      {
+        "title": "Points Below the Curve",
+        "description": "A point below the curve represents an unsaturated solution — more solute could still dissolve at that temperature."
+      },
+      {
+        "title": "Intersection Points",
+        "description": "Where two curves cross, the two substances share the same solubility at that temperature — a common source of exam traps."
+      }
+    ],
+    "questionsEyebrow": "Practice and Analysis",
+    "questionsTitle": "Solubility Curve Practice Questions",
+    "questionsSubtitle": "Click a question to expand the full step-by-step solution and the key takeaway.",
+    "questions": [
+      {
+        "question": "20℃时，甲物质的溶解度为40g。将20g甲加入50g水中充分搅拌后，所得溶液是否饱和？若不饱和，还能溶解多少甲？",
+        "steps": [
+          "第一步：根据溶解度定义，50g水中最多能溶解的甲的质量 = 40×50/100 = 20g。",
+          "第二步：已加入20g甲，恰好等于50g水能溶解的最大量。",
+          "第三步：因此该溶液恰好饱和，无法再溶解更多甲。"
+        ],
+        "answer": "溶液恰好饱和，不能再溶解甲。关键是先算出该温度下给定水量的最大溶解量，再与实际加入量比较。"
+      },
+      {
+        "question": "甲、乙两物质的溶解度曲线在30℃处相交。有人说“30℃时甲、乙两溶液的溶质质量分数一定相等”，这个说法对吗？",
+        "steps": [
+          "第一步：交点说明30℃时甲、乙两物质的溶解度数值相等。",
+          "第二步：但溶质质量分数是否相等，取决于两溶液是否都恰好是该温度下的饱和溶液。",
+          "第三步：若两溶液均为不饱和溶液，质量分数可以任意不同，不一定相等。"
+        ],
+        "answer": "说法不正确。只有当两溶液都是30℃下的饱和溶液时，质量分数才相等；这是易错的重要辨析点。"
+      },
+      {
+        "question": "某物质的溶解度曲线随温度升高而显著上升。若将该物质的热饱和溶液降温，观察到的现象是什么？",
+        "steps": [
+          "第一步：溶解度随温度升高而增大，说明降温时溶解度会减小。",
+          "第二步：原来溶解的溶质量超过了低温下的最大溶解量。",
+          "第三步：多余的溶质会以晶体形式析出，这就是冷却结晶的原理。"
+        ],
+        "answer": "会观察到晶体析出。这正是冷却结晶适用于溶解度受温度影响大的物质的原因。"
+      }
+    ],
+    "cta": {
+      "title": "看懂曲线后，去挑战结晶专题",
+      "subtitle": "溶解度曲线是理解结晶方法选择的基础，继续学习效果更好。",
+      "secondary": "查看2026真题解析"
+    }
   },
   "cta": {
     "primary": "开始学习"
@@ -477,5 +543,286 @@
     "resetLabel": "Try again",
     "correctFeedback": "Correct!",
     "incorrectFeedback": "Not quite, the correct answer is highlighted."
+  },
+  "exam2026": {
+    "hero": {
+      "eyebrow": "2026 Shanghai Exam · Solutions",
+      "title": "2026 Shanghai Exam Solution Questions, Fully Explained",
+      "subtitle": "A curated collection of 2026 Shanghai middle-school exam questions on solutions, each broken down into approach, step-by-step reasoning, and the exact spot where points are usually lost.",
+      "cta": "View Solutions"
+    },
+    "intro": {
+      "title": "How to use this analysis set",
+      "description": "Every question below is presented with its topic tag, a five-star difficulty rating, the original question text, a complete walkthrough of the solving approach, and a dedicated note on the most common mistake. Read the approach before checking the pitfall, then try to re-derive the answer yourself."
+    },
+    "questions": {
+      "eyebrow": "Detailed Solutions",
+      "subtitle": "Every question analyzed with reasoning, steps, and common mistakes highlighted.",
+      "title": "Exam Questions & Solutions"
+    },
+    "cta": {
+      "secondary": "Explore More Topics",
+      "subtitle": "Strengthen your foundation with detailed problem breakdowns.",
+      "title": "Deepen Your Understanding"
+    },
+    "overview_eyebrow": "Exam Analysis",
+    "overview_paragraph1": "The 2026 Shanghai Middle School Chemistry Exam featured solution-focused questions testing conceptual understanding and calculation skills. This section provides comprehensive analysis of each problem with step-by-step solutions.",
+    "overview_paragraph2": "Learn the reasoning behind each answer, identify common pitfalls, and build confidence for your own exam preparation.",
+    "overview_title": "2026 Exam Overview",
+    "trends_eyebrow": "Key Insights",
+    "trends_subtitle": "Recurring themes and focus areas from this year's exam.",
+    "trends_title": "Exam Trends"
+  },
+  "exam2027": {
+    "hero": {
+      "eyebrow": "2027 Shanghai Exam · Prediction",
+      "title": "2027 Shanghai Exam Solution Questions: Prediction & Strategy",
+      "subtitle": "Based on recent question patterns, here is a forward-looking prediction of likely 2027 solution-topic questions, paired with a concrete answering strategy for each.",
+      "cta": "View Predictions",
+      "imageAlt": "2027 exam prediction analysis"
+    },
+    "trends": [
+      {
+        "title": "Multi-step scenario questions",
+        "description": "Recent exams increasingly chain dissolving, cooling, filtering and calculating into one continuous real-world scenario instead of testing each step in isolation."
+      },
+      {
+        "title": "Graph-to-calculation transfer",
+        "description": "More questions require reading numeric data directly off a solubility curve, then feeding that data into a mass-fraction or crystallization calculation."
+      },
+      {
+        "title": "Concept traps over pure computation",
+        "description": "Examiners are shifting weight toward catching conceptual confusions, such as equal solubility not implying equal mass fraction, rather than rewarding memorized formulas alone."
+      },
+      {
+        "title": "Reverse-direction calculations",
+        "description": "Instead of always solving forward (start state to end state), questions increasingly give the end state and ask students to reconstruct the starting quantities."
+      }
+    ],
+    "predictions": [
+      {
+        "topic": "Dissolve + cool + filter + yield",
+        "level": 5,
+        "question": "Predicted format: given a solubility curve, describe a sequence of heating to dissolve, cooling to crystallize, filtering, then calculating the theoretical yield of crystals, followed by a question asking why the actual yield measured in the lab is lower than the theoretical value.",
+        "strategy": "Practice extracting solubility values at two different temperatures from the curve first, then apply the standard cooling-crystallization formula. For the yield gap, prepare explanations such as incomplete cooling, crystals lost during filtration, or solution residue left on the filter paper."
+      },
+      {
+        "topic": "Curve intersection reasoning",
+        "level": 4,
+        "question": "Predicted format: given the intersection point of two solubility curves, ask whether the two solutions could have equal mass fractions at that temperature and why, followed by which solution's mass fraction changes faster as temperature rises further.",
+        "strategy": "At the intersection, solubilities are equal, so two saturated solutions at that temperature do have equal mass fractions, but two unsaturated solutions do not necessarily. State this distinction explicitly rather than assuming equal solubility always means equal concentration."
+      },
+      {
+        "topic": "Reverse dilution calculation",
+        "level": 5,
+        "question": "Predicted format: given the mass fraction and mass of a solution after dilution plus the mass of water added, work backward to find the mass fraction or mass of the original solution before dilution.",
+        "strategy": "Set up an equation using the single unbreakable rule: solute mass is conserved through dilution. Define the unknown as a variable, write the equation from the diluted state, and solve algebraically instead of trying to recall a dedicated reverse formula."
+      }
+    ],
+    "cta": {
+      "subtitle": "Build your strategy with predicted question types and solutions.",
+      "title": "Prepare with Confidence"
+    },
+    "levelLabel": "Difficulty",
+    "predictionsEyebrow": "Predicted Questions",
+    "predictionsSubtitle": "Based on historical patterns and curriculum trends, these questions are likely to appear.",
+    "predictionsTitle": "2027 Predicted Questions",
+    "strategyLabel": "Strategy",
+    "trendsEyebrow": "Pattern Analysis",
+    "trendsSubtitle": "Insights from past exams to forecast 2027 question types.",
+    "trendsTitle": "Predicted Trends"
+  },
+  "practice": {
+    "hero": {
+      "eyebrow": "Comprehensive Practice",
+      "title": "Mixed Calculation Practice Across Every Difficulty Tier",
+      "subtitle": "Mass fraction, solubility, and crystallization combined into one graded practice set, from warm-up questions to full exam-level challenges, each with a complete step-by-step solution."
+    },
+    "levels": [
+      {
+        "label": "Foundation",
+        "description": "Single-concept questions that build confidence with the core mass-fraction and solubility formulas before combining them."
+      },
+      {
+        "label": "Intermediate",
+        "description": "Two concepts combined in one question, such as solubility plus mass fraction, requiring you to track two quantities at once."
+      },
+      {
+        "label": "Challenge",
+        "description": "Full multi-step scenarios mixing dissolving, crystallization and concentration, matching the hardest questions seen on the real exam."
+      }
+    ],
+    "questions": [
+      {
+        "level": "Foundation",
+        "question": "50 g of sugar is dissolved completely into 200 g of water. What is the mass fraction of the resulting solution?",
+        "steps": [
+          "Identify the solute mass (sugar) = 50 g and the solvent mass (water) = 200 g.",
+          "Total solution mass = solute mass + solvent mass = 50 + 200 = 250 g.",
+          "Mass fraction = solute mass ÷ solution mass × 100% = 50 ÷ 250 × 100% = 20%."
+        ],
+        "answer": "The mass fraction of the sugar solution is 20%."
+      },
+      {
+        "level": "Foundation",
+        "question": "At 25°C, the solubility of substance X is 40 g. How many grams of X are needed to make a saturated solution with 150 g of water at 25°C?",
+        "steps": [
+          "Solubility 40 g means 100 g of water dissolves at most 40 g of X at 25°C.",
+          "Set up a proportion: 40 g X / 100 g water = y g X / 150 g water.",
+          "Solve: y = 40 × 150 ÷ 100 = 60 g."
+        ],
+        "answer": "60 g of substance X is needed to saturate 150 g of water at 25°C."
+      },
+      {
+        "level": "Intermediate",
+        "question": "At 30°C, substance Y has a solubility of 45 g. 60 g of Y is added to 100 g of water at 30°C and stirred well. What is the mass fraction of the resulting solution?",
+        "steps": [
+          "Check whether 60 g can fully dissolve: maximum dissolvable amount is 45 g per 100 g water, so only 45 g dissolves and 15 g remains undissolved solid.",
+          "Solution mass = water mass + dissolved solute mass = 100 + 45 = 145 g.",
+          "Mass fraction = 45 ÷ 145 × 100% ≈ 31.0%."
+        ],
+        "answer": "The mass fraction is approximately 31.0%; the leftover 15 g of undissolved solid is not part of the solution."
+      },
+      {
+        "level": "Intermediate",
+        "question": "A 300 g solution has a mass fraction of 12%. If 100 g of water evaporates, what is the new mass fraction, assuming no solute precipitates?",
+        "steps": [
+          "Solute mass stays constant through evaporation: 300 × 12% = 36 g.",
+          "New solution mass = original mass − evaporated water = 300 − 100 = 200 g.",
+          "New mass fraction = 36 ÷ 200 × 100% = 18%."
+        ],
+        "answer": "The new mass fraction after evaporating 100 g of water is 18%."
+      },
+      {
+        "level": "Challenge",
+        "question": "At 80°C, the solubility of potassium nitrate is 169 g, and at 20°C it is 31.6 g. A 200 g saturated potassium nitrate solution at 80°C is cooled to 20°C. How many grams of crystals precipitate?",
+        "steps": [
+          "At 80°C, every 269 g of saturated solution (169 g solute + 100 g water) contains 169 g of solute.",
+          "For 200 g of solution: solute mass = 200 × 169 ÷ 269 ≈ 125.7 g, so water mass ≈ 200 − 125.7 = 74.3 g.",
+          "At 20°C, 74.3 g of water can dissolve at most 74.3 × 31.6 ÷ 100 ≈ 23.5 g of potassium nitrate.",
+          "Crystals precipitated = original solute mass − solute still dissolvable at 20°C = 125.7 − 23.5 ≈ 102.2 g."
+        ],
+        "answer": "Approximately 102.2 g of potassium nitrate crystals precipitate after cooling."
+      },
+      {
+        "level": "Challenge",
+        "question": "50 g of a mixture of sodium chloride and potassium nitrate is dissolved in 100 g of hot water to form a saturated solution. After cooling and filtering, 28 g of potassium nitrate crystals are obtained, and no sodium chloride precipitates. At 20°C sodium chloride's solubility is 36 g, and the filtrate is exactly saturated with both substances at 20°C. Estimate the mass fraction of sodium chloride in the original 50 g mixture.",
+        "steps": [
+          "Since sodium chloride's solubility barely changes with temperature, the 28 g precipitate is entirely potassium nitrate, not sodium chloride.",
+          "At 20°C the remaining water (100 g minus whatever is tied up in the mixture) still holds dissolved potassium nitrate at saturation; use the solubility data for the dissolved components to back out the total potassium nitrate originally present.",
+          "Sodium chloride mass = 50 g − total potassium nitrate mass, since sodium chloride never precipitates out in this scenario.",
+          "Mass fraction of sodium chloride = sodium chloride mass ÷ 50 g × 100%."
+        ],
+        "answer": "The key technique is isolating the component that does not precipitate (sodium chloride) and using the difference method: whatever is not accounted for by the precipitated and still-dissolved potassium nitrate must be sodium chloride."
+      }
+    ],
+    "cta": {
+      "subtitle": "Challenge yourself with problems across all difficulty levels.",
+      "title": "Ready to Test Your Skills?"
+    },
+    "ctaExam2026": "View 2026 Exam",
+    "ctaExam2027": "View 2027 Predictions",
+    "levelsEyebrow": "Structured Learning",
+    "levelsSubtitle": "Progress from foundational to advanced problem-solving.",
+    "levelsTitle": "Practice by Difficulty",
+    "questionsEyebrow": "Comprehensive Training",
+    "questionsSubtitle": "Integrated problems covering solute mass fraction, solubility, and crystallization.",
+    "questionsTitle": "Integrated Practice Problems"
+  },
+  "guide": {
+    "hero": {
+      "eyebrow": "Guide & About",
+      "title": "How to Use This Site, Plus Study Strategy for Grade 9 Chemistry",
+      "subtitle": "A short orientation to the whole site, practical study habits for the solution unit, a knowledge map of how every topic connects, and answers to the questions students ask most."
+    },
+    "tips": [
+      {
+        "title": "Start from the particle animation, not the formula",
+        "description": "Before memorizing any calculation formula, go through the Solution Fundamentals page and watch how solute particles actually disperse. Calculation mistakes usually trace back to a shaky mental picture, not a forgotten formula."
+      },
+      {
+        "title": "Treat the solubility curve as a data table, not a picture",
+        "description": "Practice pulling exact numeric values off the curve for at least two temperatures before touching any calculation question. Being able to read the graph quickly removes half the difficulty of curve-based problems."
+      },
+      {
+        "title": "Always write out solute mass as the one constant",
+        "description": "In every dilution, mixing, or evaporation problem, solute mass is the single quantity that does not change. Writing this down first prevents nearly every careless mistake in multi-step calculations."
+      },
+      {
+        "title": "Review your pitfalls, not just your correct answers",
+        "description": "After finishing a practice set, reread the pitfall notes on every question you got wrong, and keep a short list of your own recurring mistakes to check before the next exam."
+      }
+    ],
+    "mindmap": [
+      {
+        "node": "Solution Fundamentals",
+        "children": [
+          "Solute, solvent, solution roles",
+          "Particle-level dissolving process",
+          "Common misconceptions"
+        ]
+      },
+      {
+        "node": "Solubility Curve",
+        "children": [
+          "Reading values at a given temperature",
+          "Saturated vs unsaturated solutions",
+          "Comparing two substances"
+        ]
+      },
+      {
+        "node": "Crystallization",
+        "children": [
+          "Evaporative crystallization",
+          "Cooling crystallization",
+          "Choosing the right method"
+        ]
+      },
+      {
+        "node": "Concentration Calculation",
+        "children": [
+          "Mass fraction formula",
+          "Dilution and mixing",
+          "Multi-step combined problems"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Which page should I start with if I have never studied solutions before?",
+        "answer": "Start with Solution Fundamentals to build the correct particle-level picture, then move to Solubility Curve, Crystallization, and finally Concentration Calculation, since each later topic depends on the one before it."
+      },
+      {
+        "question": "How should I split my time between the 2026 exam analysis and the 2027 predictions?",
+        "answer": "Work through the 2026 analysis first since it reflects confirmed question styles, then use the 2027 predictions as a stretch exercise once you can solve the 2026 questions without looking at the analysis."
+      },
+      {
+        "question": "I keep making arithmetic mistakes even when my approach is correct. What should I do?",
+        "answer": "Write out every intermediate quantity with its unit instead of chaining calculations in your head, and double-check whether a substance fully dissolves before using its mass in a mass-fraction calculation."
+      },
+      {
+        "question": "How many times should I redo the Comprehensive Practice questions?",
+        "answer": "Redo each question at least twice: once right after reading the solution, and once a few days later without looking at the steps, to confirm the method has actually stuck rather than just being recognized."
+      }
+    ]
+  },
+  "concentration": {
+    "cta": {
+      "secondary": "View All Topics",
+      "subtitle": "Master solute mass fraction calculations with guided examples.",
+      "title": "Ready to Practice?"
+    },
+    "formulasEyebrow": "Core Concepts",
+    "formulasSubtitle": "Essential formulas and their applications in solution chemistry.",
+    "formulasTitle": "Key Formulas",
+    "hero": {
+      "cta": "Start Learning",
+      "eyebrow": "Solution Chemistry",
+      "subtitle": "Understand solute mass fraction, solubility, and crystallization through clear explanations and worked examples.",
+      "title": "Concentration & Solubility"
+    },
+    "questionsEyebrow": "Practice Problems",
+    "questionsSubtitle": "Step-by-step solutions to common exam questions.",
+    "questionsTitle": "Sample Questions"
   }
 }
